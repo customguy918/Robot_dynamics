@@ -580,7 +580,7 @@
 2020-06-22 08:00:47,577 ERROR CSVImportExport.cs: 132 - The following columns were not written to the CSV: Link.Joint.ChildLink.link,
 2020-06-22 08:00:47,577 ERROR CSVImportExport.cs: 132 - The following columns were not written to the CSV: Link.Joint.ChildLink.link,
 2020-06-22 08:00:47,577 INFO  ExportHelper.cs: 234 - Copying log file
-2020-06-22 08:00:47,593 INFO  ExportHelper.cs: 440 - Copying C:\Users\Aboelnasr\sw2urdf_logs\sw2urdf.log to G:\robot\export.log
+2020-06-22 08:00:47,593 INFO  ExportHelper.cs: 440 - Copying C:\Users\Parv\sw2urdf_logs\sw2urdf.log to G:\robot\export.log
 2020-06-22 08:00:47,593 INFO  ExportHelper.cs: 237 - Resetting STL preferences
 2020-06-22 08:00:47,593 INFO  ExportHelper.cs: 479 - Returning STL preferences to user preferences
 2020-06-22 08:01:11,514 INFO  SwAddin.cs: 271 - Assembly export called for file AER-11
@@ -853,4 +853,4 @@
 2020-06-22 08:02:29,255 ERROR CSVImportExport.cs: 132 - The following columns were not written to the CSV: Link.Joint.ChildLink.link,
 2020-06-22 08:02:29,255 ERROR CSVImportExport.cs: 132 - The following columns were not written to the CSV: Link.Joint.ChildLink.link,
 2020-06-22 08:02:29,271 INFO  ExportHelper.cs: 234 - Copying log file
-2020-06-22 08:02:29,271 INFO  ExportHelper.cs: 440 - Copying C:\Users\Aboelnasr\sw2urdf_logs\sw2urdf.log to G:\robot\export.log
+2020-06-22 08:02:29,271 INFO  ExportHelper.cs: 440 - Copying C:\Users\Parv\sw2urdf_logs\sw2urdf.log to G:\robot\export.log
